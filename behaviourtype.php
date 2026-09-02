@@ -13,6 +13,14 @@ defined('MOODLE_INTERNAL') || die();
  */
 class qbehaviour_stackmathgame_type extends question_behaviour_type {
     /**
+     * Questionbehaviour is set to archetypal.
+     *
+     * @return bool
+     */
+    public function is_archetypal() {
+        return true;
+    }
+    /**
      * Questions can finish during the attempt, matching adaptive STACK flows.
      *
      * @return bool
